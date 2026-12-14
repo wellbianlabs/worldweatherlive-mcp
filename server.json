@@ -3,8 +3,8 @@
   "name": "app.vercel.worldweatherlive/worldweatherlive",
   "title": "WorldWeather Live",
   "description": "Compare global weather station reports with interpolated conditions at any coordinate. No API key.",
-  "version": "1.0.0",
-  "websiteUrl": "https://worldweatherlive.vercel.app/agents.html",
+  "version": "1.0.1",
+  "websiteUrl": "https://worldweatherlive.io/agents.html",
   "repository": {
     "url": "https://github.com/wellbianlabs/worldweatherlive-mcp",
     "source": "github"
@@ -12,7 +12,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://worldweatherlive.vercel.app/mcp/"
+      "url": "https://worldweatherlive.io/mcp/"
     }
   ]
 }
