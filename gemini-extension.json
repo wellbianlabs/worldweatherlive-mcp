@@ -1,0 +1,10 @@
+{
+  "name": "worldweatherlive",
+  "version": "1.0.1",
+  "description": "Compare current weather estimates at public locations with nearby station readings, report times, and signed temperature differences.",
+  "mcpServers": {
+    "worldweatherlive": {
+      "httpUrl": "https://worldweatherlive.io/mcp/"
+    }
+  }
+}

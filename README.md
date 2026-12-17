@@ -37,3 +37,13 @@ Try asking “Compare Seoul City Hall with station KMA 108. Include UTC observat
 [Try the JSON API](https://worldweatherlive.io/agent/weather_at?lat=37.5665&lon=126.978). Analysis runs approximately every five minutes. Reports may be up to three hours old at analysis time. Check `observed_at`, `analyzed_at` and network status. Missing values are null. Humidity can be derived. Cite the provider and station ID. This service supplies current conditions, not official forecasts or warnings. Submit only public place names or coordinates you are comfortable sending to the hosted service.
 
 For issues, include a public example query, expected result and UTC timestamp. Do not include private locations or credentials.
+
+## Gemini CLI
+
+Install from this public repository with `gemini extensions install https://github.com/wellbianlabs/worldweatherlive-mcp`. Review the server address before enabling it.
+
+## Agent Plugins
+
+This repository includes a portable Agent Plugins manifest, a remote HTTP MCP connection and a skill for checking observations. In GitHub Copilot CLI, use `copilot plugin install wellbianlabs/worldweatherlive-mcp`. No local server, credential or environment variable is required. Use one connection method per client.
+
+The [station receipt log](https://worldweatherlive.io/sources.html?lang=en#stationAudit) shows current report status and 24-hour coverage. The [public JSON endpoint](https://worldweatherlive.io/api/station-health) includes individual checks. Coverage describes availability of recent observations in analysis, not hardware uptime.

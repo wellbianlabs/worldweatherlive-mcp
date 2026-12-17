@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "worldweatherlive",
+  "version": "1.0.1",
+  "description": "Compare current weather estimates at public locations with nearby station readings, report times, and signed temperature differences.",
+  "author": {
+    "name": "Wellbian Labs",
+    "url": "https://worldweatherlive.io/"
+  },
+  "homepage": "https://worldweatherlive.io/agents.html",
+  "repository": "https://github.com/wellbianlabs/worldweatherlive-mcp",
+  "keywords": [
+    "weather",
+    "observations",
+    "meteorology",
+    "metar",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "WorldWeather Live",
+        "shortDescription": "Compare weather estimates and station reports",
+        "longDescription": "Compare current weather estimates at public locations with nearby station readings, report times, and signed temperature differences.",
+        "developerName": "Wellbian Labs",
+        "websiteURL": "https://worldweatherlive.io/",
+        "capabilities": [
+          "Read"
+        ],
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png"
+      }
+    }
+  }
+}
