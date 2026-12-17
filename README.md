@@ -6,6 +6,12 @@ A public, read-only weather service for AI agents. Compare nearby stations, airp
 
 This repository contains client configuration and metadata for the hosted service. The server implementation runs separately.
 
+## Publisher and privacy
+
+[Wellbian Labs](https://wellbianlabs.io/) publishes this plugin. Review the [Terms of Service](https://wellbianlabs.io/legal/terms-of-service) and [Privacy Policy](https://wellbianlabs.io/legal/privacy-policy). For support, contact [Wellbian Labs](mailto:contact@wellbianlabs.io).
+
+Queries send the requested place name, coordinates, or station and network filters to WorldWeather Live over HTTPS. Use a public landmark or city center when a precise location is unnecessary. Do not include credentials or private addresses in a query.
+
 ## Connect
 
 Use Streamable HTTP at `https://worldweatherlive.io/mcp/`. Keep the trailing slash. For clients using an MCP servers configuration:
