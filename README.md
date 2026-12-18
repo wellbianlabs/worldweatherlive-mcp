@@ -12,6 +12,21 @@ This repository contains client configuration and metadata for the hosted servic
 
 Queries send the requested place name, coordinates, or station and network filters to WorldWeather Live over HTTPS. Use a public landmark or city center when a precise location is unnecessary. Do not include credentials or private addresses in a query.
 
+## Reproduce an integration bug in Copilot
+
+Try this prompt in a project with a weather adapter.
+
+> Use weather-adapter-regression to trace the weather card selector. Reproduce a missing 0°C reading and a cross-provider ID collision using synthetic data. Show the failing assertion before patching the selector, then run its existing suite. Do not call a live service.
+
+[Follow the debugging workflow](skills/weather-adapter-regression/SKILL.md). From the repository root with Node 18 or later, run this optional offline rehearsal. No dependencies or setup scripts are needed.
+
+```sh
+node skills/weather-adapter-regression/scripts/cases.mjs
+node --test skills/weather-adapter-regression/scripts/replay.test.mjs
+```
+
+The first command prints six synthetic input/expected pairs. The second checks the examples and demonstrates four detectable implementation mistakes. Use your own production adapter in project tests. These scripts do not run on installation.
+
 ## Connect
 
 Use Streamable HTTP at `https://worldweatherlive.io/mcp/`. Keep the trailing slash. For clients using an MCP servers configuration:
@@ -50,6 +65,6 @@ Install from this public repository with `gemini extensions install https://gith
 
 ## Agent Plugins
 
-This repository includes a portable Agent Plugins manifest, a remote HTTP MCP connection and a skill for checking observations. In GitHub Copilot CLI, use `copilot plugin install wellbianlabs/worldweatherlive-mcp`. No local server, credential or environment variable is required. Use one connection method per client.
+This repository includes a portable Agent Plugins manifest, a remote HTTP MCP connection and two skills for checking observations and debugging adapters. In GitHub Copilot CLI, use `copilot plugin install wellbianlabs/worldweatherlive-mcp`. No local server, credential or environment variable is required. Use one connection method per client.
 
 The [station receipt log](https://worldweatherlive.io/sources.html?lang=en#stationAudit) shows current report status and 24-hour coverage. The [public JSON endpoint](https://worldweatherlive.io/api/station-health) includes individual checks. Coverage describes availability of recent observations in analysis, not hardware uptime.
