@@ -1,5 +1,11 @@
 # WorldWeather Live MCP
 
+**5,350,640 distinct location coordinates across 246 countries and territories.** Search from cities to villages and compare local weather estimates with time-stamped station readings. Nearby places may share a grid cell. [See how coverage is counted](https://worldweatherlive.io/about.html).
+
+**Which model came closest?** The [daily forecast benchmark](https://worldweatherlive.io/benchmark.html) matches predictions to observations at the same coordinates and time. Compare hit rates, mean absolute errors and sample counts across 288 verification sites, five weather variables and nine forecast horizons. Regional coverage and available samples vary.
+
+The hosted MCP tools provide current conditions and station reports. Explore [forecasts up to 15 days](https://worldweatherlive.io/#forecast) and daily model scores on the website. The offline verification skill also scores forecasts from your own files.
+
 [Live map](https://worldweatherlive.io/) · [Agent guide](https://worldweatherlive.io/agents.html) · [Station coverage and sources](https://worldweatherlive.io/sources.html#countrySection) · [OpenAPI](https://worldweatherlive.io/agent/openapi.json)
 
 A public, read-only weather service for AI agents. Compare nearby stations, airport METARs and marine observations with an interpolated point estimate. Each comparison includes a signed difference and observation time. No account, API key or local installation is required.

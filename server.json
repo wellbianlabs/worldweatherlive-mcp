@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.vercel.worldweatherlive/worldweatherlive",
   "title": "WorldWeather Live",
-  "description": "Compare global weather station reports with interpolated conditions at any coordinate. No API key.",
-  "version": "1.0.1",
+  "description": "Weather for 5.35M+ locations in 246 countries and territories. Daily forecast benchmarks on the web.",
+  "version": "1.0.2",
   "websiteUrl": "https://worldweatherlive.io/agents.html",
   "repository": {
     "url": "https://github.com/wellbianlabs/worldweatherlive-mcp",

@@ -1,7 +1,7 @@
 {
   "name": "worldweatherlive",
-  "version": "1.0.1",
-  "description": "Compare current weather estimates at public locations with nearby station readings, report times, and signed temperature differences.",
+  "version": "1.0.2",
+  "description": "Check weather across 5.35M+ locations in 246 countries and territories. Compare station reports and explore daily forecast benchmarks on the website.",
   "mcpServers": {
     "worldweatherlive": {
       "httpUrl": "https://worldweatherlive.io/mcp/"
