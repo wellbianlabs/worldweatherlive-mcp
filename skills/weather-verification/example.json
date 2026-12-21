@@ -1,0 +1,117 @@
+{
+  "sites": [
+    "KSEA",
+    "KBFI"
+  ],
+  "models": [
+    "one",
+    "two"
+  ],
+  "leads": [
+    6
+  ],
+  "inputs": [
+    {
+      "site": "KSEA",
+      "data": {
+        "properties": {
+          "station": "stations/KSEA",
+          "timestamp": "2026-01-01T00:00Z",
+          "temperature": {
+            "value": 0,
+            "unitCode": "wmoUnit:degC"
+          }
+        }
+      }
+    },
+    {
+      "site": "KSEA",
+      "model": "one",
+      "issued": "2025-12-31T18:00Z",
+      "data": {
+        "utc_offset_seconds": 0,
+        "hourly": {
+          "time": [
+            "2026-01-01T00:00"
+          ],
+          "temperature_2m": [
+            1
+          ]
+        },
+        "hourly_units": {
+          "temperature_2m": "°C"
+        }
+      }
+    },
+    {
+      "site": "KSEA",
+      "model": "two",
+      "issued": "2025-12-31T18:00Z",
+      "data": {
+        "utc_offset_seconds": 0,
+        "hourly": {
+          "time": [
+            "2026-01-01T00:00"
+          ],
+          "temperature_2m": [
+            -2
+          ]
+        },
+        "hourly_units": {
+          "temperature_2m": "°C"
+        }
+      }
+    },
+    {
+      "site": "KBFI",
+      "data": {
+        "properties": {
+          "station": "stations/KBFI",
+          "timestamp": "2026-01-01T00:00Z",
+          "temperature": {
+            "value": 2,
+            "unitCode": "wmoUnit:degC"
+          }
+        }
+      }
+    },
+    {
+      "site": "KBFI",
+      "model": "one",
+      "issued": "2025-12-31T18:00Z",
+      "data": {
+        "utc_offset_seconds": 0,
+        "hourly": {
+          "time": [
+            "2026-01-01T00:00"
+          ],
+          "temperature_2m": [
+            3
+          ]
+        },
+        "hourly_units": {
+          "temperature_2m": "°C"
+        }
+      }
+    },
+    {
+      "site": "KBFI",
+      "model": "two",
+      "issued": "2025-12-31T18:00Z",
+      "data": {
+        "utc_offset_seconds": 0,
+        "hourly": {
+          "time": [
+            "2026-01-01T00:00"
+          ],
+          "temperature_2m": [
+            0
+          ]
+        },
+        "hourly_units": {
+          "temperature_2m": "°C"
+        }
+      }
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "worldweatherlive",
-  "version": "1.1.0",
-  "description": "Debug weather adapters with offline regression cases for station identity, zero readings, signed differences and UTC rollover.",
+  "version": "1.2.0",
+  "description": "Audit weather API exports, compare stations and benchmark forecast models on matched data with offline CI checks for bias, missing values and rain errors.",
   "author": {
     "name": "Wellbian Labs",
     "url": "https://worldweatherlive.io/"
@@ -11,9 +11,9 @@
   "repository": "https://github.com/wellbianlabs/worldweatherlive-mcp",
   "keywords": [
     "weather",
-    "regression-testing",
-    "fixtures",
-    "observations",
+    "forecast-verification",
+    "data-quality",
+    "ci",
     "mcp"
   ],
   "extensions": {

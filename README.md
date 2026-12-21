@@ -6,6 +6,16 @@ A public, read-only weather service for AI agents. Compare nearby stations, airp
 
 This repository contains client configuration and metadata for the hosted service. The server implementation runs separately.
 
+## Compare forecasts offline in CI
+
+Ask Copilot to use [weather-verification](skills/weather-verification/SKILL.md) to compare two archived forecast providers against station observations by lead time. Ask which samples were excluded and whether fewer rain false alarms came at the cost of more missed events. The scripts require only Node 18+ and saved files. The hosted service is optional.
+
+Run the synthetic example from the repository root.
+
+```sh
+node skills/weather-verification/scripts/import.mjs skills/weather-verification/example.json | node skills/weather-verification/scripts/verify.mjs
+```
+
 ## Publisher and privacy
 
 [Wellbian Labs](https://wellbianlabs.io/) publishes this plugin. Review the [Terms of Service](https://wellbianlabs.io/legal/terms-of-service) and [Privacy Policy](https://wellbianlabs.io/legal/privacy-policy). For support, contact [Wellbian Labs](mailto:contact@wellbianlabs.io).
