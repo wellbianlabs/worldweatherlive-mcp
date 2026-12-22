@@ -1,6 +1,6 @@
 # WorldWeather Live MCP
 
-**5,350,640 distinct location coordinates across 246 countries and territories.** Search from cities to villages and compare local weather estimates with time-stamped station readings. Nearby places may share a grid cell. [See how coverage is counted](https://worldweatherlive.io/about.html).
+**5,522,257 named weather locations across 248 countries and territories.** Search from cities to villages and compare local weather estimates with time-stamped station readings. Nearby places may share a grid cell. [See how coverage is counted](https://worldweatherlive.io/about.html).
 
 **Which model came closest?** The [daily forecast benchmark](https://worldweatherlive.io/benchmark.html) matches predictions to observations at the same coordinates and time. Compare hit rates, mean absolute errors and sample counts across 288 verification sites, five weather variables and nine forecast horizons. Regional coverage and available samples vary.
 

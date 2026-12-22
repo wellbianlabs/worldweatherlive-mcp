@@ -1,8 +1,8 @@
 {
   "name": "worldweatherlive",
   "displayName": "WorldWeather Live",
-  "version": "1.1.1",
-  "description": "Weather for 5.35M+ locations in 246 countries and territories. Compare station readings, benchmark forecasts offline and view daily scores on the web.",
+  "version": "1.1.2",
+  "description": "Weather for 5.52M+ named locations in 248 countries and territories. Compare station readings, benchmark forecasts offline and view daily scores on the web.",
   "author": { "name": "Wellbian Labs", "email": "admin@wellbianlabs.io" },
   "homepage": "https://worldweatherlive.io/agents.html",
   "repository": "https://github.com/wellbianlabs/worldweatherlive-mcp",

@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "worldweatherlive",
-  "version": "1.2.1",
-  "description": "Compare weather across 5.35M+ locations in 246 countries and territories. Benchmark forecasts offline or explore daily model scores on the web.",
+  "version": "1.2.2",
+  "description": "Compare weather across 5.52M+ named locations in 248 countries and territories. Benchmark forecasts offline or explore daily model scores on the web.",
   "author": {
     "name": "Wellbian Labs",
     "url": "https://worldweatherlive.io/"
@@ -20,8 +20,8 @@
     "com.openai": {
       "interface": {
         "displayName": "WorldWeather Live",
-        "shortDescription": "Weather at 5.35M+ locations and forecast benchmarks",
-        "longDescription": "Compare current conditions with station reports across 5,350,640 distinct location coordinates in 246 countries and territories. Benchmark forecasts offline with your own data or visit the WorldWeather Live website for daily model hit rates and errors at 288 verification sites. Coverage varies by place and lead time.",
+        "shortDescription": "Weather at 5.52M+ named locations and forecast benchmarks",
+        "longDescription": "Compare current conditions with station reports across 5,522,257 named weather locations in 248 countries and territories. Benchmark forecasts offline with your own data or visit the WorldWeather Live website for daily model hit rates and errors at 288 verification sites. Coverage varies by place and lead time.",
         "developerName": "Wellbian Labs",
         "websiteURL": "https://worldweatherlive.io/",
         "capabilities": [

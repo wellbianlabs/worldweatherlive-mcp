@@ -1,7 +1,7 @@
 {
   "name": "worldweatherlive",
-  "version": "1.0.2",
-  "description": "Check weather across 5.35M+ locations in 246 countries and territories. Compare station reports and explore daily forecast benchmarks on the website.",
+  "version": "1.0.3",
+  "description": "Check weather across 5.52M+ named locations in 248 countries and territories. Compare station reports and explore daily forecast benchmarks on the website.",
   "mcpServers": {
     "worldweatherlive": {
       "httpUrl": "https://worldweatherlive.io/mcp/"
